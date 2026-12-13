@@ -1,2 +1,2 @@
-# Excel---Telecom-Data-Analysis
+# Excel-Telecom-Data-Analysis
 Excel Data Analysis Project
