@@ -48,4 +48,4 @@ Working with discount formulas to evaluate campaign-related pricing scenarios.
 
 The complete project, including the data and analytical work, is available in the Excel workbook:
 
-"Aida Rzayeva Telecom project.xlsx"
+`Aida Rzayeva Telecom project.xlsx`
